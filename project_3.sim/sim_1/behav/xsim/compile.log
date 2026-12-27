@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Rayhan/Downloads/pe.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pe
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Rayhan/Downloads/register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Rayhan/Downloads/pe_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pe_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Rayhan/ICDEC/project_3/project_3.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

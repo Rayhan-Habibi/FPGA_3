@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../Vivado/2026.2/Vivado/data/rsb/busdef" --include "../../../../project_3.gen/sources_1/bd/design_1/ipshared/ec67/hdl" --include "../../../../project_3.gen/sources_1/bd/design_1/ipshared/8cdf/hdl" --include "D:/Rayhan/ICDEC/Vivado/2026.2/Vivado/data/xilinx_vip/include" \
+"C:/Users/Rayhan/Downloads/pe.v" \
+"C:/Users/Rayhan/Downloads/register.v" \
+"C:/Users/Rayhan/Downloads/pe_top.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

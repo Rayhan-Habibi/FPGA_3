@@ -1,0 +1,8 @@
+0.7
+2020.2
+Nov  7 2026
+01:28:33
+C:/Users/Rayhan/Downloads/pe.v,1787278301,verilog,,C:/Users/Rayhan/Downloads/register.v,,pe,,axi_vip_v1_1_12;axi_vip_v1_1_24;xilinx_vip;zynq_ultra_ps_e_vip_v1_0_12;zynq_ultra_ps_e_vip_v1_0_24,../../../../../Vivado/2026.2/Vivado/data/rsb/busdef;../../../../project_3.gen/sources_1/bd/design_1/ipshared/8cdf/hdl;../../../../project_3.gen/sources_1/bd/design_1/ipshared/ec67/hdl;D:/Rayhan/ICDEC/Vivado/2026.2/Vivado/data/xilinx_vip/include,,,,,
+C:/Users/Rayhan/Downloads/pe_top.v,1787278293,verilog,,,,pe_top,,axi_vip_v1_1_12;axi_vip_v1_1_24;xilinx_vip;zynq_ultra_ps_e_vip_v1_0_12;zynq_ultra_ps_e_vip_v1_0_24,../../../../../Vivado/2026.2/Vivado/data/rsb/busdef;../../../../project_3.gen/sources_1/bd/design_1/ipshared/8cdf/hdl;../../../../project_3.gen/sources_1/bd/design_1/ipshared/ec67/hdl;D:/Rayhan/ICDEC/Vivado/2026.2/Vivado/data/xilinx_vip/include,,,,,
+C:/Users/Rayhan/Downloads/register.v,1787278307,verilog,,C:/Users/Rayhan/Downloads/pe_top.v,,register,,axi_vip_v1_1_12;axi_vip_v1_1_24;xilinx_vip;zynq_ultra_ps_e_vip_v1_0_12;zynq_ultra_ps_e_vip_v1_0_24,../../../../../Vivado/2026.2/Vivado/data/rsb/busdef;../../../../project_3.gen/sources_1/bd/design_1/ipshared/8cdf/hdl;../../../../project_3.gen/sources_1/bd/design_1/ipshared/ec67/hdl;D:/Rayhan/ICDEC/Vivado/2026.2/Vivado/data/xilinx_vip/include,,,,,
+D:/Rayhan/ICDEC/project_3/project_3.sim/sim_1/behav/xsim/glbl.v,1789319833,verilog,,,,glbl,,axi_vip_v1_1_12;axi_vip_v1_1_24;xilinx_vip;zynq_ultra_ps_e_vip_v1_0_12;zynq_ultra_ps_e_vip_v1_0_24,,,,,,
